@@ -6,6 +6,10 @@
 
 **[Download W3MP](https://github.com/thisneq/w3mp/releases/latest)** · [Website](https://w3mp.com) · [Discord](https://discord.gg/w3mp) · [Changelog](https://github.com/thisneq/w3mp/releases)
 
+## Source code
+
+We plan to make W3MP open source in the future. The code isn't public yet. For now, this repository holds the translations and releases.
+
 ## Translations
 
 W3MP is in 18 languages. If you speak one that needs a review, you can help without writing any code.
